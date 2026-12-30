@@ -1,0 +1,4 @@
+interface:
+  display_name: "自然文案（台灣繁中）"
+  short_description: "把產品資訊和口語草稿，寫成有品牌語氣、讀者看得懂的台灣繁中行銷文案"
+  default_prompt: "請用 $natural-copy-tw 改寫下面這段文案，保留原有條件，讓讀者一眼看懂產品的好處。"
