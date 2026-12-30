@@ -1,6 +1,6 @@
 {
   "name": "natural-copy-tw",
-  "description": "台灣繁體中文行銷文案，提供寫稿、改稿、語氣整理與跨篇校對。",
+  "description": "台灣繁中自然文案，整合品牌語氣、銷售寫作、38 項校稿與交稿檢查。",
   "owner": {
     "name": "Natural Copy TW"
   },
@@ -8,7 +8,7 @@
     {
       "name": "natural-copy-tw",
       "source": "./",
-      "description": "撰寫台灣繁中行銷文案，整理口語草稿、調整語氣與凸顯賣點。"
+      "description": "台灣繁中自然文案，整合品牌語氣、銷售寫作、38 項校稿與交稿檢查。"
     }
   ]
 }
